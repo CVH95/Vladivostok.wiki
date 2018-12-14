@@ -71,6 +71,8 @@ Check at the bottom of the browser that the new log was added correctly into the
 
  DELETE method is used to eliminate an order that has been completed from the database.
 
+ When an order is PUT to the system, it returns a ticket, which is the unique way to identify this order in the system. This ticket must be saved and used in the DELETE request to be able to delete the order from the tables.
+
  ```sh
  $ python db_order_example.py 
  

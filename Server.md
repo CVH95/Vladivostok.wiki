@@ -179,3 +179,33 @@ Finally, try to run _mysqladmin_, which is a client that lets you run administra
  Capture of log contents in the browser:
 
 ![caption](https://github.com/CVH95/RSD2018/blob/master/RSD2018/imgs/server_1.0.png)
+
+## 2. Debugging
+
+- **Create jobs execution bug:**
+
+ ```sh
+ $ . venv/bin/activate
+ (venv)$ export FLASK_APP=rsd_2018_app.py 
+ (venv)$ python -m flask run
+
+ * Serving Flask app "rsd_2018_app.py"
+ * Environment: production
+   WARNING: Do not use the development server in a production environment.
+   Use a production WSGI server instead.
+ * Debug mode: off
+ * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+ Exception in thread Thread-1:
+ Traceback (most recent call last):
+  File "/usr/lib/python3.5/threading.py", line 914, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.5/threading.py", line 862, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/charlie/Workspace/WebProgramming/RSD2018/RSD2018/Server/rsd_2018_app.py", line 24, in run_job
+    con = mysql.connect()
+  File "/home/charlie/Workspace/WebProgramming/RSD2018/RSD2018/Server/venv/lib/python3.5/site-packages/flaskext/mysql.py", line 39, in connect
+    if self.app.config['MYSQL_DATABASE_HOST']:
+ AttributeError: 'NoneType' object has no attribute 'config'
+ ```
+
+ It is due to missing `con.close()` statement (closing the connection to the database after adding a new job). This issue makes the function that adds jobs to get stuck after the first entry in the database. However, it does not affect the REST API and that is why the other parts of the server work, but it does not create jobs.

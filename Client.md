@@ -99,6 +99,7 @@ Getting order with ID=1 updated.
  127.0.0.1 - - [10/Nov/2018 12:28:29] "GET /orders HTTP/1.1" 200 -
  127.0.0.1 - - [10/Nov/2018 12:44:21] "GET /event_types HTTP/1.1" 200 -
  127.0.0.1 - - [10/Nov/2018 12:59:17] "GET /orders/1 HTTP/1.1" 200 -
+```
 
 2. Other features
 

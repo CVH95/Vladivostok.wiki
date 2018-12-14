@@ -1,4 +1,4 @@
-# 1. MES Database
+# MES Database
 
 Log into MySQL with _rsd_ user credentials. 
 

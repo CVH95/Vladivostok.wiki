@@ -20,3 +20,7 @@ The workcell operation consists mainly of a UR5 robot collecting Lego bricks of 
  - Lego slide feeder.
  - Output package Slider.
  - Smart camera.
+
+## Physical layout
+
+![layout](https://github.com/CVH95/RSD2018/blob/master/RSD2018/imgs/layout.png)

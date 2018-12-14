@@ -1,4 +1,4 @@
-* [Home](https://github.com/CVH95/Shangai/wiki/Home)
+* [Home](https://github.com/CVH95/RSD2018/wiki/Home)
 * [Overview](https://github.com/CVH95/RSD2018/wiki/Overview)
 * [Operation](https://github.com/CVH95/RSD2018/wiki/Operation)
 * [MES system](https://github.com/CVH95/RSD2018/wiki/MES-system)

@@ -2,7 +2,11 @@
 
 The REST Client is implemented using Python 3. It requires to install the library Requests, to handle HTTP methods. I can interact with the server using the following entries and methods:
 
+## 1. Basic protocol methods to communicate with the MES server
+
 ### 1.1 Explanation
+
+Note that for this explanation the beta server is used.
 
  1. **Logs (POST):**
 
@@ -95,3 +99,11 @@ Getting order with ID=1 updated.
  127.0.0.1 - - [10/Nov/2018 12:28:29] "GET /orders HTTP/1.1" 200 -
  127.0.0.1 - - [10/Nov/2018 12:44:21] "GET /event_types HTTP/1.1" 200 -
  127.0.0.1 - - [10/Nov/2018 12:59:17] "GET /orders/1 HTTP/1.1" 200 -
+
+2. Other features
+
+### 2.1. PLC communication
+
+### 2.2. Keeping track of workcell statistics.
+
+### 2.3. Email notifications.

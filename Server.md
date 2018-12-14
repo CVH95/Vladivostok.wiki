@@ -1,4 +1,4 @@
-# 1. MES Server
+# MES Server
 A beta version of the MES server was provided in the lectures to try out the client.
 
 The MES system is made in Python3 and are using Flask with a SQL extension for the REST api.

@@ -103,10 +103,20 @@ Getting order with ID=1 updated.
  127.0.0.1 - - [10/Nov/2018 12:59:17] "GET /orders/1 HTTP/1.1" 200 -
 ```
 
-2. Other features
+## 2. Other features
 
 ### 2.1. PLC communication
 
+The Pi and the PLC communicate using TCP/IP sockets in Ethernet. The Pi has to be configured as a client. Since the IP of the PLC is 169.254.112.197 there is no need of manually modifying the routing tables, because PLC's address domain does not conflict with the MES network domain. The channel between Pi and PLC is set in port 6000. 
+
+Since the orders should be packed in less than a minute once they are get from the database, the Pi is constantly listening to the PLC. It does not get the orders until it receives the command _new_ from it. Basically, the messages that the PLC can send to the Pi are numbers bewteen 0 and 6 (workcell states), and commands _new_ and _err_. This last one indicates that the order received has some invalid quantity (like more than 2 yellows or 5 reds...). In case that _err_ message is received, that order is rejected and the Pi gets a new one. In case or receiving status 6 while processing the order (emergency stop), the order that was been processed is canceled and does not count.
+
+The messages that the Pi can send to the PLC are the greeting _hi_, and the order list in the format _blue,red,yellow_.
+
 ### 2.2. Keeping track of workcell statistics.
 
+The function _count\_points()_ in _mes\_api.py_ is used to keep track of the workcell statistics over the shift. It accounts the total number of bricks of each type packed, the total number of boxes and cycles ran (including rejected and canceled orders), the total point score (which depends on the bricks packed and the timing) and some timing statistics such as minimum, average and maximun time spent in packing orders. This stats are displayed in the command line when the client is shut down (run the _run\_workcell.sh_ script to have them).
+
 ### 2.3. Email notifications.
+
+It is implemented also a block of functions to send email notifications with major events happening during the shift. By default it is disabled, but to use it it just requires un-commenting some lines in _mes\_client.py_.

@@ -117,6 +117,62 @@ The messages that the Pi can send to the PLC are the greeting _hi_, and the orde
 
 The function _count\_points()_ in _mes\_api.py_ is used to keep track of the workcell statistics over the shift. It accounts the total number of bricks of each type packed, the total number of boxes and cycles ran (including rejected and canceled orders), the total point score (which depends on the bricks packed and the timing) and some timing statistics such as minimum, average and maximun time spent in packing orders. This stats are displayed in the command line when the client is shut down (run the _run\_workcell.sh_ script to have them).
 
+```
+###########
+# SUMMARY #
+###########
+
+
+RUNTIME:
+
+
+The system was started On Sat Dec 15 17:26:25 2018 - Status code = 23
+The system was stopped On Sat Dec 15 17:53:00 2018 - Status code = 9
+Total number of cycles: 23
+
+
+PACKAGING:
+
+
+Total number of packed boxes: 21
+Total score: 229
+Total number of packed blue bricks: 30
+Total number of packed red bricks: 34
+Total number of packed yellow: 17
+Total number of packed bricks: 81
+Largest order packed:
+  >> id: 1056
+  >> Amount of bricks: 7
+Order with the highest score:
+  >> id: 1057
+  >> Points: 24
+Order with the lowest score:
+  >> id: 1054
+  >> Points: 5
+
+
+OPERATING SPEED:
+
+
+Fastest order packed:
+  >> id: 1072
+  >> Time: 17.06 seconds
+Slowest order packed:
+  >> id: 1063
+  >> Time: 2.16 minutes
+Average time used to pack orders: 46.99 seconds
+
+
+INTERRUPTIONS:
+
+
+Times the system was stopped: 1
+Number of rejected orders: 0
+
+
+WorkCell #3 shutdown
+```
+
 ### 2.3. Email notifications.
 
 It is implemented also a block of functions to send email notifications with major events happening during the shift. By default it is disabled, but to use it it just requires un-commenting some lines in _mes\_client.py_.

@@ -17,3 +17,5 @@ The following diagram shows the working flow of the communication with the MES s
 ## Flow diagram: Communication during order processing.
 
 The following diagram shows the flow of the 3-way communication while the workcell is processing an order.
+
+![plc blocks](https://github.com/CVH95/RSD2018/blob/master/RSD2018/imgs/plc_blocks.png)

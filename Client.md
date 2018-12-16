@@ -126,48 +126,48 @@ The function _count\_points()_ in _mes\_api.py_ is used to keep track of the wor
 RUNTIME:
 
 
-The system was started On Sat Dec 15 17:26:25 2018 - Status code = 23
-The system was stopped On Sat Dec 15 17:53:00 2018 - Status code = 9
-Total number of cycles: 23
+The system was started On Sat Dec 15 22:07:21 2018 - Status code = 23
+The system was stopped On Sat Dec 15 23:37:09 2018 - Status code = 9
+Total number of cycles: 82
 
 
 PACKAGING:
 
 
-Total number of packed boxes: 21
-Total score: 229
-Total number of packed blue bricks: 30
-Total number of packed red bricks: 34
-Total number of packed yellow: 17
-Total number of packed bricks: 81
+Total number of packed boxes: 78
+Total score: 1066
+Total number of packed blue bricks: 111
+Total number of packed red bricks: 178
+Total number of packed yellow: 79
+Total number of packed bricks: 368
 Largest order packed:
-  >> id: 1056
-  >> Amount of bricks: 7
+  >> id: 14
+  >> Amount of bricks: 9
 Order with the highest score:
-  >> id: 1057
-  >> Points: 24
+  >> id: 14
+  >> Points: 27
 Order with the lowest score:
-  >> id: 1054
-  >> Points: 5
+  >> id: 22
+  >> Points: 3
 
 
 OPERATING SPEED:
 
 
 Fastest order packed:
-  >> id: 1072
-  >> Time: 17.06 seconds
+  >> id: 4
+  >> Time: 16.53 seconds
 Slowest order packed:
-  >> id: 1063
-  >> Time: 2.16 minutes
-Average time used to pack orders: 46.99 seconds
+  >> id: 78
+  >> Time: 3.24 minutes
+Average time used to pack orders: 45.96 seconds
 
 
 INTERRUPTIONS:
 
 
-Times the system was stopped: 1
-Number of rejected orders: 0
+Times the system was stopped: 3
+Number of rejected orders: 1
 
 
 WorkCell #3 shutdown
